@@ -18,7 +18,7 @@ A full-stack web application for managing blood donors, donations, and blood ban
 - Java 17
 
 ### Frontend
-- HTML5, CSS3, JavaScript (Vanilla)
+- HTML5, CSS3, JavaScript
 - Responsive design
 
 ## Prerequisites
@@ -26,7 +26,6 @@ A full-stack web application for managing blood donors, donations, and blood ban
 - Java 17 or higher
 - Maven
 - MySQL Server 8.0+
-- Node.js (optional, for development)
 
 ## Setup Instructions
 
